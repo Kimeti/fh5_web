@@ -1,0 +1,29 @@
+# 数据库
+data/*.db
+
+# Go 编译产物
+backend/*.exe
+backend/*.exe~
+backend/*.dll
+backend/*.so
+backend/*.dylib
+
+# 前端依赖和构建产物
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+
+# 日志
+*.log
+
+# 编辑器
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.sw?
+.DS_Store
+
+# 环境变量文件
+.env
+.env.*
